@@ -1,0 +1,11 @@
+,order_id,customer_id,customer_name,age,city,product,category,quantity,price,discount,status,order_date
+0,1001,501,Aarav Patel,28,Ahmedabad,Laptop,Electronics,1,55000,5,Delivered,2024-01-10
+1,1002,502,Neha Shah,32,Surat,Mobile,Electronics,2,18000,10,Delivered,2024-01-12
+2,1003,503,Rahul Mehta,26,Vadodara,Shoes,Fashion,1,2500,0,Returned,2024-01-15
+3,1004,504,Khushi Modi,29,Rajkot,TV,Electronics,1,30000,8,Delivered,2024-01-18
+4,1005,505,Amit Yadav,34,Mumbai,Headphones,Electronics,3,1500,15,Delivered,2024-01-21
+5,1006,506,Simran Kaur,27,Delhi,Dress,Fashion,2,1800,5,Cancelled,2024-01-25
+6,1007,507,Karan Singh,31,Pune,Microwave,Home,1,7000,12,Delivered,2024-01-26
+7,1008,508,Priya Nair,24,Bangalore,Watch,Fashion,1,3200,10,Delivered,2024-01-29
+8,1009,509,Rakesh Jain,38,Indore,Refrigerator,Home,1,42000,7,Delivered,2024-02-02
+9,1010,510,Riya Verma,25,Jaipur,Bag,Fashion,2,1500,0,Delivered,2024-02-02
